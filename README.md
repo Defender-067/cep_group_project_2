@@ -2,7 +2,7 @@
 
 # Roles
 
-Shayan Waqar - Prompt
-Rayyan Ahmed Mohamed Sharif - Voiceover for presentation
-Janeeshan Uthayakumar - Presentation Slides
-Victor Mugisho - Research
+- Shayan Waqar - Prompt
+- Rayyan Ahmed Mohamed Sharif - Voiceover for presentation
+- Janeeshan Uthayakumar - Presentation Slides
+- Victor Mugisho - Research
