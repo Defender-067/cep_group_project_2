@@ -5,9 +5,9 @@ Last updated December 12, 2026
 
 **Research question** — Does Ontario’s AI disclosure rule give applicants enough information to challenge an unfair rejection?
 
-## Ontario’s 2026 disclosure requirement
+## Ontario’s 2026 disclosure requirement.
 
-### 1. Government of Ontario — Employment standards guide
+### 1. Government of Ontario — Employment standards guide.
 
 [Requirements related to publicly advertised job postings](https://www.ontario.ca/document/your-guide-employment-standards-act-0/requirements-related-publicly-advertised-job)
 
