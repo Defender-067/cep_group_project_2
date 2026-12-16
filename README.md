@@ -23,7 +23,7 @@ Our group examined whether Ontario’s 2026 disclosure rule gives applicants eno
 | --- | --- | --- |
 | Shayan Waqar | 129887253 | AI prompts and script |
 | Rayyan Ahmed Mohamed Sharif | 121031264 | Presentation voiceover |
-| Jeneeshan Uthayakumar | Pending | Presentation slides |
+| Jeneeshan Uthayakumar | 042554097 | Presentation slides |
 | Victor Mugisho | 143919256 | Research |
 
 ## Key findings
