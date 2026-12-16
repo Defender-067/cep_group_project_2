@@ -9,7 +9,7 @@ Our group examined whether Ontario’s 2026 disclosure rule gives applicants eno
 ## Presentation
 
 **Public YouTube video** — [https://www.youtube.com/watch?v=Q-4Ht2mVC20](url).
-[Presentation slides](slides/sildes.pptx) · [Narration script](scripts/script.md) · Target length 2 minutes 45 seconds
+[Presentation slides](slides/[AI in Recruitment slides revised.pptx](url)) · [Narration script](scripts/[AI in Recruitment video script (Updated).md](url)) · Target length 2 minutes 45 seconds
 
 ## Discussion question
 
