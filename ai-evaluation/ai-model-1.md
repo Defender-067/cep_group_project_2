@@ -1,4 +1,4 @@
-##AI:Claude Sonnet 5.5
+## AI:Claude Sonnet 5.5
 ## Prompt
 
 You are a college instructor evaluating a student group project for a basic computer science course about artificial intelligence. Please review the project at the links below and suggest a grade using the rubric I have provided. Give me a score for each category, an overall suggested grade, specific strengths, and areas to improve.
