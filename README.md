@@ -8,7 +8,7 @@ Our group examined whether Ontario’s 2026 disclosure rule gives applicants eno
 
 ## Presentation
 
-**Public YouTube video** — Link pending.
+**Public YouTube video** — [https://www.youtube.com/watch?v=Q-4Ht2mVC20](url).
 [Presentation slides](slides/sildes.pptx) · [Narration script](scripts/script.md) · Target length 2 minutes 45 seconds
 
 ## Discussion question
